@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroZoo - Pecuária de Precisão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">Agro<span>Zoo</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#manejo">Manejo Inteligente</a></li>
+                    <li><a href="#interativo">Simulador</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Zootecnia e Tecnologia no Campo</h1>
+            <p>Otimizando a produção animal com foco no bem-estar, nutrição de precisão e sustentabilidade agropecuária.</p>
+            <a href="#manejo" class="btn-main">Conhecer Soluções</a>
+        </div>
+    </section>
+
+    <section id="manejo" class="section-padding">
+        <div class="container">
+            <h2>Tecnologia Aplicada à Produção Animal</h2>
+            <p class="section-subtitle">Inovações agronômicas que garantem saúde para o rebanho e alta rentabilidade.</p>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?q=80&w=600&auto=format&fit=crop" alt="Gado bovino pastando de forma saudável">
+                    <h3>Pecuária de Precisão</h3>
+                    <p>Uso de brincos eletrônicos e sensores IoT para monitorar a saúde, temperatura e localização do rebanho em tempo real.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?q=80&w=600&auto=format&fit=crop" alt="Pastagem verde sob manejo rotacionado">
+                    <h3>Pastoreio Rotacionado Voisin</h3>
+                    <p>Divisão inteligente das pastagens para otimizar o consumo de capim, permitindo a regeneração do solo e evitando a degradação.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=600&auto=format&fit=crop" alt="Animais de fazenda recebendo alimentação balanceada">
+                    <h3>Nutrição Balanceada</h3>
+                    <p>Formulação de rações e silagens com base em análises laboratoriais para garantir a máxima conversão alimentar com o menor impacto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interativo" class="section-padding bg-light">
+        <div class="container text-center">
+            <h2>Simulador de Capacidade de Pastagem</h2>
+            <p class="section-subtitle">Selecione o tamanho da sua área e descubra uma estimativa recomendada de UA (Unidade Animal).</p>
+            
+            <div class="interactive-box">
+                <div class="form-group">
+                    <label for="hectares">Tamanho do Pasto (em Hectares):</label>
+                    <input type="number" id="hectares" placeholder="Ex: 50" min="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="tipo-pasto">Qualidade da Pastagem:</label>
+                    <select id="tipo-pasto">
+                        <option value="0">-- Escolha uma condição --</option>
+                        <option value="baixa">Degradada (0.5 UA/ha)</option>
+                        <option value="media">Média/Natural (1.0 UA/ha)</option>
+                        <option value="alta">Rotacionada/Intensiva (3.0 UA/ha)</option>
+                    </select>
+                </div>
+                
+                <button id="btn-simular">Calcular Capacidade</button>
+                
+                <div id="resultado-simulador" class="resultado-escondido">
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-padding bg-dark">
+        <div class="container">
+            <h2 class="text-white">Fale com Nossos Consultores</h2>
+            <div class="contato-grid">
+                
+                <div class="contato-info">
+                    <h3>Atendimento Técnico</h3>
+                    <p><strong>Telefone Fictício:</strong> (62) 99876-5432</p>
+                    <p><strong>E-mail Fictício:</strong> suporte@agrozooficticio.com.br</p>
+                    <p><strong>Horário:</strong> Segunda a Sexta, das 8h às 17h</p>
+                </div>
+                
+                <form id="form-contato" class="form-estilizado">
+                    <input type="text" id="nome" placeholder="Seu Nome" required>
+                    <input type="email" id="email" placeholder="Seu E-mail" required>
+                    <textarea id="mensagem" placeholder="Como podemos ajudar no manejo do seu rebanho?" rows="4" required></textarea>
+                    <button type="submit">Enviar Solicitação</button>
+                    <p id="msg-sucesso" class="sucesso-txt"></p>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroZoo Agronomia. Desenvolvido para manejo inteligente de animais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
